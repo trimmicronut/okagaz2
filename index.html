@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f2f4">
+  <title>ОкаГаз — газоснабжение предприятий и частных домов в Нижегородской области</title>
+  <meta name="description" content="Проектирование, строительство и реконструкция газопроводов в Дзержинске и Нижегородской области. Расчёт расхода газа, помощь с техническими условиями, монтаж и пусконаладка.">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M13 4l8 8-8 8"/></symbol>
+      <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+      <symbol id="phone" viewBox="0 0 24 24"><path d="M4.6 3.2 7.8 3l2.4 5.7-2.4 2.1c1.4 2.7 3.1 4.4 5.6 5.6l2.2-2.4 5.4 2.5v2.9c0 1.3-1 2-2.3 1.9C11 20.6 3.4 13.1 2.8 5.6c-.1-1.5.6-2.3 1.8-2.4Z"/></symbol>
+      <symbol id="location" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10A7.5 7.5 0 0 1 19.5 10Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v10A1.5 1.5 0 0 0 4 15.5h1"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="mast">
+    <div class="frame bar">
+      <a class="logo" href="#top" aria-label="ОкаГаз — в начало">ОкаГаз</a>
+      <nav class="nav" id="navigation" aria-label="Основная навигация">
+        <details class="services">
+          <summary>Услуги <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+          <div class="submenu">
+            <a href="#engineering">Все услуги</a>
+            <a href="#business">Предприятиям</a>
+            <a href="#home">Частным лицам</a>
+          </div>
+        </details>
+        <a href="#terms">Стоимость и сроки</a>
+        <a href="#about">О компании</a>
+        <a href="#area">География</a>
+        <a href="#contacts">Контакты</a>
+        <div class="mobile-links">
+          <a href="tel:+78313370216">+7 (8313) 37-02-16</a>
+          <a href="mailto:info@okagaz.ru">info@okagaz.ru</a>
+          <a href="#discuss" class="button">Обсудить объект</a>
+        </div>
+      </nav>
+      <a class="telephone" href="tel:+78313370216" aria-label="Позвонить +7 (8313) 37-02-16"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span>+7 (8313) 37-02-16</span></a>
+      <a class="button header-action" href="#discuss">Обсудить объект</a>
+      <button class="burger" aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="frame hero" aria-labelledby="heading">
+      <div class="hero-copy">
+        <h1 id="heading"><strong>Газоснабжение</strong> <br>предприятий <br>и&nbsp;частных домов</h1>
+        <p>Проектируем, строим и&nbsp;реконструируем газопроводы в&nbsp;Нижегородской области.</p>
+        <div class="routes">
+          <a href="#business" class="button primary">Предприятиям <svg aria-hidden="true" class="icon down"><use href="#arrow"/></svg></a>
+          <a href="#home" class="button border">Частным лицам <svg aria-hidden="true" class="icon down"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="slideshow" role="group" aria-roledescription="карусель" aria-label="Фотографии с объектов">
+        <div class="slides">
+          <img class="slide active" src="media/line.webp" alt="Подвод газа к котлам" width="700" height="933" fetchpriority="high">
+          <img class="slide" src="media/building.webp" alt="Наружный газопровод у производственного здания" width="960" height="1280" aria-hidden="true" fetchpriority="low">
+        </div>
+        <div class="slide-controls">
+          <div class="count" aria-hidden="true"><span>01</span><i></i>02</div>
+          <button type="button" class="circle prev" aria-label="Предыдущая фотография"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+          <button type="button" class="circle next" aria-label="Следующая фотография"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+        </div>
+        <span class="sr" id="slide-status" aria-live="polite" aria-atomic="true"></span>
+      </div>
+    </section>
+
+    <section class="frame engineering" id="engineering" aria-labelledby="services-title">
+      <div class="section-top">
+        <h2 id="services-title"><span>Наши</span> услуги</h2>
+        <a class="text-link" href="#terms">Стоимость и&nbsp;сроки <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="catalog">
+        <article class="offering is-open">
+          <img src="media/station.webp" width="972" height="530" alt="" loading="lazy">
+          <h3>
+            <button type="button" class="panel-toggle" aria-expanded="true" aria-controls="requirements-brief">
+              Технические условия
+            </button>
+          </h3>
+          <div class="brief" id="requirements-brief">
+            <div>
+              <p>Рассчитаем максимальный часовой расход газа и&nbsp;поможем оформить заявку на&nbsp;подключение.</p>
+              <a href="#requirements" class="read-more" aria-haspopup="dialog" aria-label="Подробнее — технические условия">
+                <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg> Подробнее
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="offering">
+          <img src="media/equipment.jpg" width="1280" height="960" alt="" loading="lazy">
+          <h3>
+            <button type="button" class="panel-toggle" aria-expanded="false" aria-controls="design-brief">
+              Проектирование
+            </button>
+          </h3>
+          <div class="brief" id="design-brief" inert>
+            <div>
+              <p>Подготовим проект наружных и&nbsp;внутренних газопроводов и&nbsp;согласуем его с&nbsp;газораспределительной организацией.</p>
+              <a href="#design" class="read-more" aria-haspopup="dialog" aria-label="Подробнее — проектирование">
+                <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg> Подробнее
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="offering">
+          <img src="media/trench.webp" width="964" height="1280" alt="" loading="lazy">
+          <h3>
+            <button type="button" class="panel-toggle" aria-expanded="false" aria-controls="construction-brief">
+              Строительство
+            </button>
+          </h3>
+          <div class="brief" id="construction-brief" inert>
+            <div>
+              <p>Проложим газопровод до&nbsp;здания и&nbsp;внутри него. Подберём способ прокладки с&nbsp;учётом дорог и&nbsp;подземных коммуникаций.</p>
+              <a href="#construction" class="read-more" aria-haspopup="dialog" aria-label="Подробнее — строительство">
+                <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg> Подробнее
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="offering">
+          <img src="media/pipe.jpg" width="960" height="1280" alt="" loading="lazy">
+          <h3>
+            <button type="button" class="panel-toggle" aria-expanded="false" aria-controls="reconstruction-brief">
+              Реконструкция
+            </button>
+          </h3>
+          <div class="brief" id="reconstruction-brief" inert>
+            <div>
+              <p>Перенесём участок газопровода, если он мешает строительству здания или установке оборудования.</p>
+              <a href="#reconstruction" class="read-more" aria-haspopup="dialog" aria-label="Подробнее — реконструкция">
+                <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg> Подробнее
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <dialog class="service-detail" id="requirements" aria-labelledby="requirements-title">
+        <button type="button" class="close-detail" aria-label="Закрыть" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+        <div class="detail-copy">
+          <h2 id="requirements-title">Расчёт расхода газа и&nbsp;получение ТУ</h2>
+          <p>Максимальный часовой расход газа (МЧРГ) показывает, сколько кубометров газа потребуется объекту за&nbsp;час при наибольшей нагрузке. Для расчёта нужны характеристики оборудования и&nbsp;данные о&nbsp;режиме его работы.</p>
+          <p>По&nbsp;доверенности подаём заявку на&nbsp;подключение от&nbsp;вашего имени. При необходимости прилагаем расчёт МЧРГ.</p>
+          <p>Технические условия (ТУ) выдаёт газораспределительная организация. В&nbsp;них указаны планируемая точка подключения, давление и&nbsp;максимальный часовой расход газа.</p>
+          <a class="button" href="#discuss">Обсудить объект <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </dialog>
+      <dialog class="service-detail" id="design" aria-labelledby="design-title">
+        <button type="button" class="close-detail" aria-label="Закрыть" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+        <div class="detail-copy">
+          <h2 id="design-title">Проект газоснабжения</h2>
+          <p>Начинаем с&nbsp;замеров на&nbsp;объекте. При необходимости организуем топографическую съёмку и&nbsp;инженерно-геологические изыскания.</p>
+          <dl class="spec">
+            <div>
+              <dt>Наружные газопроводы <span>ГСН</span></dt>
+              <dd>Определяем трассу, диаметры труб и&nbsp;способ прокладки. На&nbsp;плане и&nbsp;продольном профиле отмечаем пересечения с&nbsp;дорогами и&nbsp;подземными коммуникациями.</dd>
+            </div>
+            <div>
+              <dt>Внутреннее газоснабжение <span>ГСВ</span></dt>
+              <dd>Разрабатываем схему прокладки газопроводов в&nbsp;здании. Указываем места установки запорной арматуры, приборов учёта и&nbsp;газоиспользующего оборудования.</dd>
+            </div>
+          </dl>
+          <p>При необходимости представляем ваши интересы в&nbsp;Ростехнадзоре по&nbsp;доверенности. Для подписания отдельных документов, например дополнительного соглашения, может понадобиться ваше участие.</p>
+          <a class="button" href="#discuss">Обсудить объект <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </dialog>
+      <dialog class="service-detail" id="construction" aria-labelledby="construction-title">
+        <button type="button" class="close-detail" aria-label="Закрыть" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+        <div class="detail-copy">
+          <h2 id="construction-title">Прокладка газопроводов</h2>
+          <p>Для прокладки труб используем открытые траншеи или бестраншейный способ. Под дорогами применяем горизонтальное направленное бурение (ГНБ), чтобы сохранить покрытие проезжей части.</p>
+          <p>Там, где дорогу приходится вскрывать, восстанавливаем покрытие после монтажа. Для защиты подземных стальных газопроводов от&nbsp;коррозии монтируем станции электрохимической защиты (ЭХЗ).</p>
+          <p class="addition">Также прокладываем водопровод и&nbsp;канализацию.</p>
+          <a class="button" href="#discuss">Обсудить объект <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </dialog>
+      <dialog class="service-detail" id="reconstruction" aria-labelledby="reconstruction-title">
+        <button type="button" class="close-detail" aria-label="Закрыть" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+        <div class="detail-copy">
+          <h2 id="reconstruction-title">Вынос и&nbsp;переустройство газопровода</h2>
+          <p>Если труба проходит на&nbsp;месте будущего здания, проектируем новую трассу и&nbsp;выносим участок сети за&nbsp;пределы зоны строительства.</p>
+          <p>При переносе плиты или котла в&nbsp;доме или квартире подготовим проект переустройства и&nbsp;возьмём на&nbsp;себя его согласование.</p>
+          <a class="button" href="#discuss">Обсудить объект <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="content industry split space" id="business">
+      <div class="industry-media">
+        <h2><span>Промышленные</span> <br>и&nbsp;коммерческие объекты</h2>
+        <img class="boilers" src="media/boilers.webp" width="960" height="1280" loading="lazy" alt="Газопровод и горелки промышленных котлов">
+      </div>
+      <div class="industry-text">
+        <article>
+          <h3>Производственные площадки</h3>
+          <p>Прокладываем газопроводы по&nbsp;территории предприятия и&nbsp;внутри цехов. Работаем с&nbsp;сетями низкого и&nbsp;среднего давления, а&nbsp;также высокого давления I&nbsp;и&nbsp;II&nbsp;категорий.</p>
+          <p>Монтируем технологические печи, газовые воздухонагреватели и&nbsp;инфракрасные излучатели.</p>
+          <details class="more">
+            <summary><span aria-hidden="true"></span>Как учитываем расширение производства</summary>
+            <p>Рассчитываем суммарный расход газа для действующего и&nbsp;нового оборудования. Например, если в&nbsp;цехе устанавливают вторую печь, учитываем, будут&nbsp;ли обе печи работать одновременно. Сравниваем результат с&nbsp;максимальным часовым расходом газа по&nbsp;действующим <a href="#requirements" aria-haspopup="dialog">техническим условиям</a>.</p>
+          </details>
+        </article>
+        <article>
+          <h3>Регулирование давления, учёт газа и&nbsp;автоматика</h3>
+          <p>Устанавливаем шкафные и&nbsp;блочные газорегуляторные пункты. Они снижают давление газа и&nbsp;поддерживают его на&nbsp;заданном уровне. Монтируем узлы учёта с&nbsp;дистанционной передачей показаний.</p>
+          <p>В&nbsp;котельных и&nbsp;производственных помещениях устанавливаем системы автоматического контроля загазованности, контрольно-измерительные приборы и&nbsp;автоматику.</p>
+        </article>
+        <article>
+          <h3>Котельные и&nbsp;тепловые пункты</h3>
+          <p>Проектируем и&nbsp;монтируем системы газоснабжения промышленных, блочно-модульных и&nbsp;крышных котельных. Выполняем пусконаладочные работы. При режимно-наладочных испытаниях определяем рабочие параметры котлов при разных нагрузках.</p>
+          <p>Для подключения отопления и&nbsp;горячего водоснабжения здания к&nbsp;тепловой сети проектируем и&nbsp;монтируем индивидуальные тепловые пункты (ИТП).</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="home" class="frame homes">
+      <div class="inset">
+        <div class="section-top">
+          <h2><span>Частные дома</span> и&nbsp;квартиры</h2>
+          <a class="text-link" href="#area"><svg class="icon" aria-hidden="true"><use href="#location"/></svg>Условия выезда инженера</a>
+        </div>
+        <div class="home-grid">
+          <article class="connection">
+            <h3>Первое подключение дома</h3>
+            <ol>
+              <li>Если вы ещё не&nbsp;подавали заявку на&nbsp;подключение, поможем оформить документы и&nbsp;получить <a href="#requirements" aria-haspopup="dialog">технические условия</a>. Если условия уже выданы, инженер изучит их и&nbsp;приедет на&nbsp;замеры.</li>
+              <li>Покажите инженеру, где вы планируете установить котёл, плиту или водонагреватель. От&nbsp;этого зависит, с&nbsp;какой стороны лучше ввести газопровод в&nbsp;дом и&nbsp;как проложить трубы до&nbsp;каждого прибора.</li>
+              <li>Трассу на&nbsp;участке выберем с&nbsp;учётом въезда, построек и&nbsp;других коммуникаций. В&nbsp;проекте покажем, где пройдут трубы и&nbsp;где будут стоять краны и&nbsp;счётчик.</li>
+              <li>После согласования проекта смонтируем газопровод на&nbsp;участке и&nbsp;в&nbsp;доме. При необходимости установим дымоход.</li>
+              <li>Газораспределительная организация проверит выполнение технических условий, присоединит газопровод к&nbsp;действующей сети и&nbsp;проведёт первичный пуск газа.</li>
+            </ol>
+          </article>
+          <article class="changes">
+            <h3>Переустройство газопровода в&nbsp;доме или квартире</h3>
+            <p>Если планируете перенести плиту или котёл, обратитесь к&nbsp;нам до&nbsp;начала отделки. Тогда расположение труб можно будет учесть при планировке кухни или котельной.</p>
+            <p>При замене котла на&nbsp;более мощный проверим, не&nbsp;превысит&nbsp;ли расход газа значение, указанное в&nbsp;технических условиях.</p>
+            <a class="text-link" href="#reconstruction" aria-haspopup="dialog">Проект переустройства <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="terms" class="terms">
+      <div class="content">
+        <h2>Стоимость, сроки и&nbsp;порядок работ</h2>
+        <div class="terms-grid">
+          <div class="timeline">
+            <h3>Ориентировочные сроки</h3>
+            <dl>
+              <div><dt>Частные дома и&nbsp;коммерческие объекты</dt><dd>3–6 месяцев</dd></div>
+              <div><dt>Промышленные объекты</dt><dd>4–8 месяцев</dd></div>
+            </dl>
+            <p>Точный срок зависит от&nbsp;объёма монтажа и&nbsp;длительности согласований. Дату подключения и&nbsp;первичного пуска газа согласуют с&nbsp;газораспределительной организацией.</p>
+          </div>
+          <div class="payment">
+            <h3>Когда можно узнать стоимость монтажа?</h3>
+            <p>После согласования проекта. К&nbsp;этому моменту известны длина и&nbsp;диаметр газопровода, способ прокладки, объём земляных работ и&nbsp;перечень оборудования.</p>
+            <h3>Как проходит оплата?</h3>
+            <p>Сначала вы вносите предоплату за&nbsp;проектирование и, если ТУ ещё нет, за&nbsp;подготовку документов для их получения. На&nbsp;монтаж заключаем отдельный договор. Работаем с&nbsp;НДС.</p>
+            <h3>Кто закупает материалы и&nbsp;оборудование?</h3>
+            <p>Трубы и&nbsp;другие монтажные материалы закупаем мы. Оборудование приобретает заказчик. Продажей и&nbsp;ремонтом газового оборудования не&nbsp;занимаемся.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="frame space" id="about">
+      <div class="story">
+        <div class="story-main">
+          <img loading="lazy" width="1156" height="867" src="media/plant.webp" alt="Оборудование в производственном помещении">
+          <h2>О <span>компании</span></h2>
+          <p class="intro">Проекты «ОкаГаз» разрабатывают штатные инженеры, газопроводы строят наши монтажные бригады.</p>
+          <p>ООО «ОкаГаз» зарегистрировано в&nbsp;2019&nbsp;году. У&nbsp;нас есть собственная спецтехника и&nbsp;склад материалов в&nbsp;Решетихе.</p>
+        </div>
+        <div class="story-foot">
+          <h3>Опыт работы</h3>
+          <div>
+            <p>Мы работали на&nbsp;предприятии «Калинов Мост» в&nbsp;Дзержинске, в&nbsp;многоквартирном доме для сотрудников ткацкой фабрики в&nbsp;Володарске и&nbsp;в&nbsp;посёлке Фролищи.</p>
+            <p>Выполняли работы в&nbsp;СНТ «Луч» и&nbsp;«Восход» в&nbsp;Игумнове, «Дружба-2» и&nbsp;№&nbsp;2 имени Мичурина в&nbsp;Колодкине.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="area" class="content split area">
+      <h2><span>География работ</span> <br>и&nbsp;выезд инженера</h2>
+      <div>
+        <p class="lead">Работаем в&nbsp;Дзержинске, Володарске, Балахне, Чкаловске и&nbsp;окрестностях.</p>
+        <p>Выезжаем в&nbsp;Дачный, Игумново, Гавриловку, Ильино, Решетиху и&nbsp;соседние населённые пункты.</p>
+        <p>После заключения договора на&nbsp;проектирование инженер выезжает в&nbsp;перечисленные населённые пункты бесплатно. Крупные заказы за&nbsp;пределами этой территории, в&nbsp;том числе в&nbsp;других регионах, берём по&nbsp;договорённости.</p>
+      </div>
+    </section>
+
+    <section class="frame contact" id="contacts">
+      <div class="inset">
+        <div class="contact-grid" id="discuss">
+          <div class="direct">
+            <h2>Обсудить объект</h2>
+            <a href="tel:+78313370216">+7 (8313) 37-02-16</a>
+            <div class="email">
+              <a href="mailto:info@okagaz.ru">info@okagaz.ru</a>
+              <button type="button" class="copy" aria-label="Скопировать почту" title="Скопировать почту" data-copy="info@okagaz.ru"><svg aria-hidden="true" class="icon"><use href="#copy"/></svg></button>
+            </div>
+          </div>
+          <div class="prepare">
+            <p class="lead">Позвоните нам или напишите на&nbsp;почту. Укажите адрес объекта и&nbsp;кратко опишите задачу. Если есть технические условия, приложите их к&nbsp;письму.</p>
+            <div>
+              <div>
+                <h3>Для предприятия</h3>
+                <p>Перечислите действующее и&nbsp;новое оборудование. По&nbsp;возможности приложите его технические характеристики.</p>
+              </div>
+              <div>
+                <h3>Для частного дома</h3>
+                <p>Укажите, какие газовые приборы планируете установить. Если дом в&nbsp;СНТ, сообщите название товарищества и&nbsp;номер участка.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="office contact-grid" id="office">
+          <div>
+            <h3>Офис в&nbsp;Дзержинске</h3>
+            <address>Проспект Ленина, 107Б, 1-й&nbsp;этаж, офис&nbsp;21</address>
+            <a href="https://yandex.ru/maps/?text=Дзержинск%2C%20проспект%20Ленина%2C%20107Б" class="text-link" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon"><use href="#location"/></svg>Показать на карте</a>
+          </div>
+          <div>
+            <h3>Часы работы</h3>
+            <dl class="hours">
+              <div><dt>Понедельник — четверг</dt><dd>8:00–17:00</dd></div>
+              <div><dt>Пятница</dt><dd>8:00–16:00</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="content footer">
+    <div class="legal" id="details">
+      <div>
+        <h2>Реквизиты</h2>
+        <button type="button" class="text-link" data-copy="#legal-data"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>Скопировать</button>
+      </div>
+      <div id="legal-data">
+        <div><strong>ООО «ОкаГаз»</strong><p>ИНН 5214013912<br>ОГРН 1195275040212</p></div>
+        <div><strong>Юридический адрес</strong><p>Нижний Новгород, Казанское шоссе,&nbsp;14, офис&nbsp;51</p></div>
+        <div><strong>Генеральный директор</strong><p>Курносов Юрий Юрьевич</p></div>
+      </div>
+    </div>
+    <div class="footline">
+      <a class="logo" href="#top" aria-label="ОкаГаз — в начало">ОкаГаз</a>
+      <nav aria-label="Ссылки в подвале">
+        <a href="#engineering">Услуги</a>
+        <a href="#business">Предприятиям</a>
+        <a href="#home">Частным лицам</a>
+        <a href="#terms">Стоимость и&nbsp;сроки</a>
+      </nav>
+      <a class="up-link" href="#top">Наверх <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+  <div class="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
